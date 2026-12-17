@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "last_updated": "2026-12-15",
-  "data_vintage": "IMF WEO October 2026 | 10Y yields: monthly averages, Oct 2026",
+  "last_updated": "2026-12-17",
+  "data_vintage": "IMF WEO October 2026 | 10Y yields: monthly averages, Nov 2026",
   "projection_year": 2026,
   "debt_year": 2025,
   "imf": {
@@ -14,7 +14,7 @@
   "yields": {
     "definition": "Monthly average 10Y government bond yield. US: FRED GS10. Others: OECD long term interest rates via FRED.",
     "latest_month": "2026-11",
-    "typical_month": "2026-10"
+    "typical_month": "2026-11"
   },
   "data_status": [],
   "countries": [
@@ -22,16 +22,16 @@
       "name": "Spain",
       "iso3": "ESP",
       "debt": 100.5,
-      "r": 4.07,
+      "r": 3.89,
       "g": 6.22,
       "real_growth": 2.51,
       "deflator": 3.61,
-      "r_g": -2.15,
+      "r_g": -2.33,
       "pb": -0.23,
-      "pb_star": -2.03,
-      "fiscal_gap": 1.8,
+      "pb_star": -2.2,
+      "fiscal_gap": 1.97,
       "sustainable": true,
-      "r_month": "2026-10",
+      "r_month": "2026-11",
       "r_source": "FRED API IRLTLT01ESM156N",
       "flags": [],
       "r_eff": 2.263
@@ -40,16 +40,16 @@
       "name": "Switzerland",
       "iso3": "CHE",
       "debt": 40.1,
-      "r": 0.51,
+      "r": 0.58,
       "g": 2.54,
       "real_growth": 1.85,
       "deflator": 0.68,
-      "r_g": -2.03,
+      "r_g": -1.96,
       "pb": -0.21,
-      "pb_star": -0.79,
-      "fiscal_gap": 0.58,
+      "pb_star": -0.77,
+      "fiscal_gap": 0.55,
       "sustainable": true,
-      "r_month": "2026-10",
+      "r_month": "2026-11",
       "r_source": "FRED API IRLTLT01CHM156N",
       "flags": [],
       "r_eff": -0.079
@@ -58,16 +58,16 @@
       "name": "Japan",
       "iso3": "JPN",
       "debt": 204.8,
-      "r": 2.75,
+      "r": 2.64,
       "g": 3.46,
       "real_growth": 0.75,
       "deflator": 2.69,
-      "r_g": -0.71,
+      "r_g": -0.82,
       "pb": -1.17,
-      "pb_star": -1.4,
-      "fiscal_gap": 0.22,
+      "pb_star": -1.62,
+      "fiscal_gap": 0.45,
       "sustainable": true,
-      "r_month": "2026-10",
+      "r_month": "2026-11",
       "r_source": "FRED API IRLTLT01JPM156N",
       "flags": [],
       "r_eff": 0.137
@@ -76,16 +76,16 @@
       "name": "Canada",
       "iso3": "CAN",
       "debt": 113.6,
-      "r": 3.87,
+      "r": 3.72,
       "g": 6.24,
       "real_growth": 1.12,
       "deflator": 5.07,
-      "r_g": -2.37,
+      "r_g": -2.52,
       "pb": -2.56,
-      "pb_star": -2.53,
-      "fiscal_gap": -0.02,
-      "sustainable": false,
-      "r_month": "2026-10",
+      "pb_star": -2.69,
+      "fiscal_gap": 0.14,
+      "sustainable": true,
+      "r_month": "2026-11",
       "r_source": "FRED API IRLTLT01CAM156N",
       "flags": [],
       "r_eff": -0.064
@@ -112,16 +112,16 @@
       "name": "Australia",
       "iso3": "AUS",
       "debt": 51.9,
-      "r": 5.26,
+      "r": 4.99,
       "g": 4.86,
       "real_growth": 1.94,
       "deflator": 2.87,
-      "r_g": 0.41,
+      "r_g": 0.14,
       "pb": -2.17,
-      "pb_star": 0.2,
-      "fiscal_gap": -2.37,
+      "pb_star": 0.07,
+      "fiscal_gap": -2.24,
       "sustainable": false,
-      "r_month": "2026-10",
+      "r_month": "2026-11",
       "r_source": "FRED API IRLTLT01AUM156N",
       "flags": [],
       "r_eff": 2.089
@@ -130,16 +130,16 @@
       "name": "United Kingdom",
       "iso3": "GBR",
       "debt": 102.1,
-      "r": 5.34,
+      "r": 5.2,
       "g": 3.86,
       "real_growth": 1.27,
       "deflator": 2.56,
-      "r_g": 1.47,
+      "r_g": 1.33,
       "pb": -1.15,
-      "pb_star": 1.45,
-      "fiscal_gap": -2.6,
+      "pb_star": 1.31,
+      "fiscal_gap": -2.46,
       "sustainable": false,
-      "r_month": "2026-10",
+      "r_month": "2026-11",
       "r_source": "FRED API IRLTLT01GBM156N",
       "flags": [],
       "r_eff": 2.672
@@ -148,16 +148,16 @@
       "name": "Germany",
       "iso3": "DEU",
       "debt": 62.7,
-      "r": 3.42,
+      "r": 3.3,
       "g": 3.98,
       "real_growth": 1.32,
       "deflator": 2.62,
-      "r_g": -0.56,
+      "r_g": -0.68,
       "pb": -3.37,
-      "pb_star": -0.34,
-      "fiscal_gap": -3.03,
+      "pb_star": -0.41,
+      "fiscal_gap": -2.96,
       "sustainable": false,
-      "r_month": "2026-10",
+      "r_month": "2026-11",
       "r_source": "FRED API IRLTLT01DEM156N",
       "flags": [],
       "r_eff": 1.552
@@ -184,16 +184,16 @@
       "name": "France",
       "iso3": "FRA",
       "debt": 115.5,
-      "r": 4.89,
+      "r": 4.82,
       "g": 2.15,
       "real_growth": 0.41,
       "deflator": 1.73,
-      "r_g": 2.74,
+      "r_g": 2.67,
       "pb": -2.9,
-      "pb_star": 3.1,
-      "fiscal_gap": -6.0,
+      "pb_star": 3.02,
+      "fiscal_gap": -5.91,
       "sustainable": false,
-      "r_month": "2026-10",
+      "r_month": "2026-11",
       "r_source": "FRED API IRLTLT01FRM156N",
       "flags": [],
       "r_eff": 2.172
@@ -300,24 +300,24 @@
       }
     },
     "6M": {
-      "date": "2026-05-31",
+      "date": "2026-06-30",
       "kind": "reconstructed",
       "imf_vintage": "Apr2026",
       "target_year": 2026,
       "debt_year": 2025,
       "countries": {
         "ESP": {
-          "r": 3.45,
-          "r_month": "2026-04",
+          "r": 3.48,
+          "r_month": "2026-05",
           "real_growth": 2.09,
           "deflator": 3.04,
           "pb": 0.29,
           "debt": 100.4,
-          "fiscal_gap": 1.96
+          "fiscal_gap": 1.93
         },
         "CHE": {
-          "r": 0.45,
-          "r_month": "2026-04",
+          "r": 0.44,
+          "r_month": "2026-05",
           "real_growth": 1.34,
           "deflator": 0.46,
           "pb": 0.34,
@@ -325,71 +325,71 @@
           "fiscal_gap": 0.86
         },
         "ITA": {
-          "r": 3.82,
-          "r_month": "2026-04",
+          "r": 3.84,
+          "r_month": "2026-05",
           "real_growth": 0.52,
           "deflator": 2.3,
           "pb": 0.79,
           "debt": 137.1,
-          "fiscal_gap": -0.53
+          "fiscal_gap": -0.55
         },
         "JPN": {
-          "r": 2.52,
-          "r_month": "2026-04",
+          "r": 2.65,
+          "r_month": "2026-05",
           "real_growth": 0.72,
           "deflator": 1.36,
           "pb": -1.74,
           "debt": 206.5,
-          "fiscal_gap": -2.61
+          "fiscal_gap": -2.88
         },
         "CAN": {
-          "r": 3.52,
-          "r_month": "2026-04",
+          "r": 3.54,
+          "r_month": "2026-05",
           "real_growth": 1.5,
           "deflator": 3.84,
           "pb": -2.43,
           "debt": 113.5,
-          "fiscal_gap": -0.41
+          "fiscal_gap": -0.43
         },
         "GBR": {
-          "r": 4.82,
-          "r_month": "2026-04",
+          "r": 4.94,
+          "r_month": "2026-05",
           "real_growth": 0.8,
           "deflator": 2.46,
           "pb": -1.23,
           "debt": 102.3,
-          "fiscal_gap": -2.76
+          "fiscal_gap": -2.88
         },
         "DEU": {
-          "r": 3.0,
-          "r_month": "2026-04",
+          "r": 3.05,
+          "r_month": "2026-05",
           "real_growth": 0.79,
           "deflator": 2.64,
           "pb": -2.83,
           "debt": 62.9,
-          "fiscal_gap": -2.56
+          "fiscal_gap": -2.59
         },
         "USA": {
-          "r": 4.32,
-          "r_month": "2026-04",
+          "r": 4.48,
+          "r_month": "2026-05",
           "real_growth": 2.32,
           "deflator": 2.87,
           "pb": -3.67,
           "debt": 123.9,
-          "fiscal_gap": -2.57
+          "fiscal_gap": -2.76
         },
         "FRA": {
-          "r": 3.73,
-          "r_month": "2026-04",
+          "r": 3.74,
+          "r_month": "2026-05",
           "real_growth": 0.86,
           "deflator": 1.36,
           "pb": -2.71,
           "debt": 116.0,
-          "fiscal_gap": -4.41
+          "fiscal_gap": -4.43
         },
         "AUS": {
-          "r": 4.97,
-          "r_month": "2026-04",
+          "r": 4.98,
+          "r_month": "2026-05",
           "real_growth": 2.01,
           "deflator": 3.6,
           "pb": -1.34,
@@ -399,24 +399,24 @@
       }
     },
     "1Y": {
-      "date": "2025-11-30",
+      "date": "2025-12-31",
       "kind": "reconstructed",
       "imf_vintage": "Oct2025",
       "target_year": 2025,
       "debt_year": 2024,
       "countries": {
         "ESP": {
-          "r": 3.15,
-          "r_month": "2025-10",
+          "r": 3.18,
+          "r_month": "2025-11",
           "real_growth": 2.91,
           "deflator": 2.06,
           "pb": -0.58,
           "debt": 101.6,
-          "fiscal_gap": 1.24
+          "fiscal_gap": 1.21
         },
         "CHE": {
-          "r": 0.18,
-          "r_month": "2025-10",
+          "r": 0.19,
+          "r_month": "2025-11",
           "real_growth": 0.95,
           "deflator": 0.09,
           "pb": 0.36,
@@ -424,62 +424,62 @@
           "fiscal_gap": 0.67
         },
         "ITA": {
-          "r": 3.44,
-          "r_month": "2025-10",
+          "r": 3.46,
+          "r_month": "2025-11",
           "real_growth": 0.55,
           "deflator": 2.17,
           "pb": 0.52,
           "debt": 135.3,
-          "fiscal_gap": -0.42
+          "fiscal_gap": -0.45
         },
         "JPN": {
-          "r": 1.66,
-          "r_month": "2025-10",
+          "r": 1.8,
+          "r_month": "2025-11",
           "real_growth": 1.08,
           "deflator": 2.78,
           "pb": -0.86,
           "debt": 236.1,
-          "fiscal_gap": 4.21
+          "fiscal_gap": 3.87
         },
         "CAN": {
-          "r": 3.13,
-          "r_month": "2025-10",
+          "r": 3.17,
+          "r_month": "2025-11",
           "real_growth": 1.15,
           "deflator": 2.4,
           "pb": -1.86,
           "debt": 111.3,
-          "fiscal_gap": -1.38
+          "fiscal_gap": -1.43
         },
         "GBR": {
-          "r": 4.57,
-          "r_month": "2025-10",
+          "r": 4.5,
+          "r_month": "2025-11",
           "real_growth": 1.31,
           "deflator": 3.53,
           "pb": -1.81,
           "debt": 101.2,
-          "fiscal_gap": -1.51
+          "fiscal_gap": -1.44
         },
         "DEU": {
-          "r": 2.62,
-          "r_month": "2025-10",
+          "r": 2.66,
+          "r_month": "2025-11",
           "real_growth": 0.19,
           "deflator": 2.34,
           "pb": -1.61,
           "debt": 63.5,
-          "fiscal_gap": -1.66
+          "fiscal_gap": -1.69
         },
         "USA": {
-          "r": 4.06,
-          "r_month": "2025-10",
+          "r": 4.09,
+          "r_month": "2025-11",
           "real_growth": 2.02,
           "deflator": 2.43,
           "pb": -3.8,
           "debt": 122.3,
-          "fiscal_gap": -3.29
+          "fiscal_gap": -3.32
         },
         "FRA": {
           "r": 3.44,
-          "r_month": "2025-10",
+          "r_month": "2025-11",
           "real_growth": 0.67,
           "deflator": 1.2,
           "pb": -3.39,
@@ -487,13 +487,13 @@
           "fiscal_gap": -5.13
         },
         "AUS": {
-          "r": 4.23,
-          "r_month": "2025-10",
+          "r": 4.42,
+          "r_month": "2025-11",
           "real_growth": 1.81,
           "deflator": 2.94,
           "pb": -1.71,
           "debt": 50.7,
-          "fiscal_gap": -1.44
+          "fiscal_gap": -1.53
         }
       }
     },
